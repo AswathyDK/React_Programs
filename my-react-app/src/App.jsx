@@ -6,7 +6,12 @@ import './App.css'
 import Welcome from './Welcome';
 import Name from './Name';
 import Calculation from './Calculation';
-import Employee from './Employe';
+// import Employee from './Employe';
+import Emplyeeprop from './employeprop';
+import Count from './count';
+import Event from './eventhandler';
+import Nmaechange from './onchange';
+import EmployeeEvent from './onsubmit'
 function App() {
   const [count, setCount] = useState(0)
 
@@ -124,7 +129,17 @@ function App() {
     < Name />
     < Calculation /> */}
 
-    < Employee />
+    {/* < Employee />, */}
+    {/* <h1>Employee Details</h1>
+    < Emplyeeprop name="Aswathy" role ="	Python Developer" experience={1} />
+
+    < Emplyeeprop name="Anu" role ="	React Developer" experience={2} />
+    < Emplyeeprop name="Rahul" role ="	Django Developer" experience={3} />, */}
+
+    {/* < Count /> */}
+    {/* < Event /> */}
+    {/* < Nmaechange /> */}
+    < EmployeeEvent />
     </>
     
   )
