@@ -15,6 +15,8 @@ import EmployeeEvent from './onsubmit'
 import Empmap from './mapfunction'
 import Empfilter from './filter_mapfunction'
 import Empexample from './example'
+// import Employeelist from './addemployee'
+import Employeelist from './emplouedelete'
 function App() {
   const [count, setCount] = useState(0)
 
@@ -145,7 +147,9 @@ function App() {
     {/* < EmployeeEvent /> */}
     {/* <Empmap /> */}
     {/* < Empfilter /> */}
-    <Empexample />
+    {/* <Empexample /> */}
+    {/* < Employeelist /> */}
+    < Employeelist />
     </>
     
   )
